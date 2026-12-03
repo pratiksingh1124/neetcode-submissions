@@ -1,0 +1,39 @@
+
+class PrefixTree:
+
+    def __init__(self):
+        self.children = {}
+        self.isEnd = False
+
+    def insert(self, word):
+        curr = self
+
+        for ch in word:
+            if ch not in curr.children:
+                curr.children[ch] = PrefixTree()
+
+            curr = curr.children[ch]
+
+        curr.isEnd = True
+
+    def search(self, word):
+        curr = self
+
+        for ch in word:
+            if ch not in curr.children:
+                return False
+
+            curr = curr.children[ch]
+
+        return curr.isEnd
+
+    def startsWith(self, prefix):
+        curr = self
+
+        for ch in prefix:
+            if ch not in curr.children:
+                return False
+
+            curr = curr.children[ch]
+
+        return True
