@@ -1,6 +1,6 @@
 # Data Structures & Algorithms: My Solutions
 
-My Python solutions to [NeetCode](https://neetcode.io) problems, 75 solved so far. I'm a first-year BTech CSE student using this repository to build problem-solving skills and prepare for technical interviews.
+My Python solutions to [NeetCode](https://neetcode.io) problems, 80+ solved so far. I'm a first-year BTech CSE student using this repository to build problem-solving skills and prepare for technical interviews.
 
 ## 🎯 Goals
 
@@ -35,7 +35,6 @@ Data Structures & Algorithms/
 
 ## 🔄 Automatic Sync
 
-Solutions are pushed here automatically through NeetCode's GitHub Sync
 Solutions are pushed here automatically through NeetCode's GitHub Sync.
 
-*One problem at a time. Consistency over everything.*
+*One problem at a time.*
